@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple To-Do List</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My To-Do List</h1>
+        
+        <div class="input-section">
+            <!-- Form input untuk task dan tanggal -->
+            <input type="text" id="todoInput" placeholder="Add a new task...">
+            <input type="date" id="todoDate">
+
+            <!-- Teks validasi yang muncul jika input null -->
+            <div class="error" id="inputError">The input form cannot be empty. Please enter a task!</div>
+            <button class="btn btn-primary" id="addBtn">Add Task</button>
+        </div>
+        
+        <!-- Tombol Filter (filter by task yang sudah selesai, belum selesai, dan all) -->
+        <div class="filter-section">
+            <label for="filterSelect">Filter:</label>
+            <select id="filterSelect">
+                <option value="all">All Tasks</option>
+                <option value="completed">Completed</option>
+                <option value="incomplete">Incomplete</option>
+            </select>
+        </div>
+        
+        <div class="button-group">
+            <button class="btn btn-secondary" id="filterBtn">Apply Filter</button>
+            <button class="btn btn-danger" id="deleteAllBtn">Delete All</button>
+        </div>
+        
+        <ul class="todo-list" id="todoList">
+            <li class="empty-state"></li>
+        </ul>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
